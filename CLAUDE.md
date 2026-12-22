@@ -1,6 +1,6 @@
 # ai-drugs
 
-Street sales to strangers (switched on from the radial menu) and weed plants that grow outside, persist in the DB and are streamed to nearby players. Depends on ai-core (money, characters, duty, prompts, progress, radial layer); uses the active inventory through ai-core's inventory layer (lib `inventory`), police alerts through lib `dispatch`, the sell switch through lib `radial` (any radial menu).
+Street sales to strangers (switched on from the radial menu) and weed plants that grow outside, persist in the DB and are streamed to nearby players. Depends on ai-core (money, characters, duty, radial layer) and ai-lib's UI (prompts and progress); uses the active inventory through ai-core's inventory layer (lib `inventory`), police alerts through lib `dispatch`, the sell switch through lib `radial` (any radial menu).
 
 ## Decisions
 
