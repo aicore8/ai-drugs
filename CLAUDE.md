@@ -5,7 +5,7 @@ Street sales to strangers (switched on from the radial menu) and weed plants tha
 ## Decisions
 
 - The server decides every sale (drug, count, price, refusal, alert); the client only brings a networked stranger over and sends its net id. The server checks that ped: alive, not a player, within 3 m, and not a buyer of the last 10 minutes. The sale cooldown is a lib `KeyedCooldowns` by character id (survives a reconnect), the served buyers one by entity.
-- Police on duty and the police check come from lib `online` (`onDutyFor`, `dutyJob`).
+- Police on duty and the police check come from lib `online` (`countOnDuty`, `onDutyIn`).
 - Plants: server memory is the truth (loaded once after `createDatabaseTables`), streamed by 128 m cell with lib `AreaStream` and indexed by planted minute. The client's lib `AreaFollower` sends `area` when its cell changes (checked against the server position); the player gets the 3x3 cells once, then puts and removes (`plants` event, each message carrying the server time and growing time).
 - A planting in flight holds its spot and its owner's count until the INSERT answers (`reserve`), so quick seeds cannot pass `maxPlants` or stack within 2 m.
 - The rot sweep (every minute, after the load) reads only the planted minutes that just passed grow + rot time and deletes rows with one `DELETE ... WHERE id IN (?)` per 500. Bench: `packages/lib/bench/scripts-b.bench.ts`.
