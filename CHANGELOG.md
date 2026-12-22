@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.7](https://github.com/aicore8/ai-drugs/compare/v0.1.6...v0.1.7) (2026-12-22)
+
+
+### Documentation
+
+* menus, prompts and progress come from ai-lib ([0a6b589](https://github.com/aicore8/ai-drugs/commit/0a6b5897bd8f369fb7beb7c42aa66a7677a5527d))
+* **rules:** match the note to the current code ([9486f71](https://github.com/aicore8/ai-drugs/commit/9486f71cdb82d510cff55d90f5b1c93004a3268c))
+
 ## [0.1.6](https://github.com/aicore8/ai-drugs/compare/v0.1.5...v0.1.6) (2026-11-18)
 
 
